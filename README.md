@@ -12,16 +12,33 @@ All of the code is built on python but a seperate C++ code was written for the R
 
 # Installation
 
-Reference the README.md in the associated folders (**display** and **nano**) for their respective setup guides
+Reference the README.md in the associated folders (**display** and **nano**) for their respective setup guides.
 
 
 # Cited Information
 
-Ultralytics YOLOv11: https://docs.ultralytics.com/guides/nvidia-jetson/
+Ultralytics YOLOv11: 
 
-NVIDIA: https://developer.nvidia.com/embedded/learn/tutorials/first-picture-csi-usb-camera
+* https://docs.ultralytics.com/models/yolo11/
 
-VLAN Network: https://computingforgeeks.com/how-to-create-vlan-network-interface-on-ubuntu-noble/
+* https://docs.ultralytics.com/guides/nvidia-jetson/
+
+NVIDIA: 
+
+* https://developer.nvidia.com/embedded/learn/get-started-jetson-orin-nano-devkit
+
+* https://developer.nvidia.com/embedded/learn/tutorials/first-picture-csi-usb-camera
+
+Raspberry PI:
+
+* https://linuxconfig.org/how-to-enable-x11-forwarding-on-raspberry-pi
+
+* https://www.raspberrypi.com/software/
+
+
+VLAN Network: 
+
+* https://computingforgeeks.com/how-to-create-vlan-network-interface-on-ubuntu-noble/
 
 
 
