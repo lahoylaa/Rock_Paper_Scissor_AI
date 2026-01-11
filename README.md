@@ -39,6 +39,3 @@ Raspberry PI:
 VLAN Network: 
 
 * https://computingforgeeks.com/how-to-create-vlan-network-interface-on-ubuntu-noble/
-
-
-
