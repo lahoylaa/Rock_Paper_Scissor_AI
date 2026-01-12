@@ -1,19 +1,56 @@
 # Rock_Paper_Scissor_AI
+This project demonstrates a real-time computer vision system using a YOLOv11-based deep learning model trained to detect rock, paper, and scissors hand gestures.
 
-This project showcases the real-time object detection functionality of the YOLO (You Only Look Once) AI model. The model is trained on rock paper scissor gestures.
+Inference is performed on an NVIDIA Jetson Orin Nano using GPU acceleration. Detected gestures and metadata are transmitted over UDP to a Raspberry Pi, where image rendering and score tracking are handled with minimal latency.
 
-A NVIDIA Jetson Nano Orin was used to load the YOLOv11 AI model and camera connections.
 
-The NVIDIA Jetson Nano Orin would then transmit the captured AI over UDP protocol over to a Raspeberry PI for image rendering and score tracking.
+<!-- This section is hidden and will not appear in the rendered README -->
 
-There are an alternative Windows version of the host configuration that can be used to host the AI model as well as run the rendering without the Raspberry PI. See folder **windows**
+<!--
+An alternative Windows-based configuration is also provided, allowing both inference and rendering to run on a single host without requiring a Raspberry Pi (see the `windows/` folder).
 
-All of the code is built on python but a seperate C++ code was written for the Raspberry PI to ensure that latency is maintained as low as possible for as close as real-time detection.
+The system is primarily implemented in Python, with a separate C++ rendering application on the Raspberry Pi to ensure low-latency, near real-time performance.
+-->
+
+<!--
+## Feature Improvements
+- Add C++ display rendering for faster on Raspberry Pi
+- Condense code to work on Windows without Raspberry Pi and Jetson Nano
+-->
+
+---
+
+# Features
+- Real-time gesture detection using YOLOv11
+- GPU-accelerated interface on NVIDIA Jetson Nano
+- Low-latency UDP communication
+- Designed for real-time performance with live camera input
+- Modular architecture separating inference, communication, and display
+- Cross-platform support embedded (Jetson + Raspberry Pi)
+
+---
 
 # Installation
 
 Reference the README.md in the associated folders (**display** and **nano**) for their respective setup guides.
 
+1. Set up Jetson Orin Nano (see 'nano/README.md')
+2. Set up display (see 'display/README.md')
+3. Run inference on Jetson Orin Nano
+4. Run display on Raspberry Pi
+
+---
+
+# Dependencies (Summary)
+- Python
+- Ultralytics YOLOv11
+- OpenCV
+
+--- 
+
+# Demo
+
+---
 
 # Cited Information
 
@@ -39,3 +76,6 @@ Raspberry PI:
 VLAN Network: 
 
 * https://computingforgeeks.com/how-to-create-vlan-network-interface-on-ubuntu-noble/
+
+
+
